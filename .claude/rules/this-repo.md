@@ -15,5 +15,5 @@
   (`-SkipIssue`), en ze worden gesloten zodra hun taken dicht zijn. Een taak die afhangt van een
   geparkeerde eerdere taak wordt geparkeerd als `awaiting-pull`, met een verwijzing naar die taak.
 - **The specialists:** the orchestrator (Chris) is always loaded through `CLAUDE.md` ->
-  `.claude/specialists/SPECIALISTS.md`, which carries his body import, his lens import and this repo's
+  `.dkj/dkj-specialists/SPECIALISTS.md`, which carries his body import, his lens import and this repo's
   roster.

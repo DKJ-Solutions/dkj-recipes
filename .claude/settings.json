@@ -25,7 +25,7 @@
   "enabledPlugins": {
     "dkj-repo-workflow-dkj@dkj-marketplace": true,
     "dkj-repo-workflow@dkj-marketplace": true,
-    "dkj-subagents-alpha@dkj-marketplace": true,
-    "dkj-subagents-developers@dkj-marketplace": true
+    "dkj-specialists-alpha@dkj-marketplace": true,
+    "dkj-specialists-developers@dkj-marketplace": true
   }
 }
